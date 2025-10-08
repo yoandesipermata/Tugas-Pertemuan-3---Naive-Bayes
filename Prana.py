@@ -1,0 +1,1 @@
+print("saya baru join projet ini")
